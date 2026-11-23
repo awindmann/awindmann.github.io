@@ -95,7 +95,7 @@ My publications are also listed on [Google Scholar](https://scholar.google.com/c
   [DOI](https://doi.org/10.1109/ICPS51978.2022.9816866)
 - **On a Uniform Causality Model for Industrial Automation**<br>
   M. Krantz, **A. Windmann**, R. Heesch, L. Moddemann, O. Niggemann.<br>
-  *arXiv preprint 2209.09618.*
+  *Poster at the International Workshop on Principles of Diagnosis (DX 2022).*
   [arXiv](https://arxiv.org/abs/2209.09618)
 - **SmartShip - AI-based assistance systems for the maritime sector**<br>
   P. Ivanovic, J. J. Schöttler, **A. Windmann**, P. Neumann.<br>
