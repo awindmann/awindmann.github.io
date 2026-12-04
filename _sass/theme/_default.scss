@@ -36,12 +36,15 @@ $sidebar-screen-min-width   : 1024px;
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #52adc8;
+    /* Links darkened from #52adc8 (2.6:1 on white) to pass WCAG AA (4.9:1) */
+    --global-link-color                 : #267a94;
     --global-link-color-hover           : mix(#000, #2f7f93, 25%);
-    --global-link-color-visited         : mix(#fff, #2f7f93, 25%);  
+    --global-link-color-visited         : #2f6f86;
     --global-masthead-link-color        : #{$dark-gray};
-    --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
+    --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);
     --global-text-color                 : #{$dark-gray};
     --global-text-color-light           : #{$light-gray};
+    /* Secondary text that must stay readable, such as CV dates and employers */
+    --global-text-color-muted           : #5e6469;
     --global-thead-color                : #{$lighter-gray};
 }

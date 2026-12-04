@@ -1,0 +1,79 @@
+/* ==========================================================================
+   CV PAGE
+   Entries in _pages/cv.md are an h3 with the class cv-entry, holding the
+   title and a span.cv-date, followed by a p.cv-org line and an optional list
+   or paragraph. Skills are a definition list with the class cv-skills.
+   ========================================================================== */
+
+.page__content {
+
+  /* Entry header: title left, dates right; dates wrap below on narrow screens */
+  h3.cv-entry {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    column-gap: 1em;
+    margin: 1.75em 0 0.2em;
+    font-size: 1.05em;
+  }
+
+  h2 + h3.cv-entry {
+    margin-top: 1em;
+  }
+
+  .cv-date {
+    font-size: $type-size-6;
+    font-weight: normal;
+    color: var(--global-text-color-muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  p.cv-org {
+    margin: 0 0 0.5em;
+    font-size: 0.9em;
+    color: var(--global-text-color-muted);
+  }
+
+  /* Keep the bullets close to their own entry */
+  p.cv-org + ul,
+  p.cv-org + p {
+    margin-top: 0;
+  }
+
+  h3.cv-entry ~ ul li,
+  .cv-list li {
+    margin-bottom: 0.35em;
+  }
+
+  dl.cv-skills {
+    margin: 1em 0 0;
+
+    @include breakpoint($small) {
+      display: grid;
+      grid-template-columns: 7.5em 1fr;
+      column-gap: 1em;
+      row-gap: 0.6em;
+    }
+
+    /* Override the template's small, indented dd and spaced dt */
+    dt {
+      margin: 0;
+      font-weight: bold;
+    }
+
+    dd {
+      margin: 0 0 0.6em;
+      font-size: 1em;
+
+      @include breakpoint($small) {
+        margin: 0;
+      }
+
+      p {
+        margin: 0;
+      }
+    }
+  }
+}

@@ -12,7 +12,7 @@ I design evaluations that show how machine learning models fail when sensors bre
 
 My main project is [SensorFault-Bench](https://github.com/awindmann/SensorFault-Bench), an open-source benchmark that tests how time series forecasting models degrade under controlled sensor faults. [The paper introducing it](https://arxiv.org/abs/2605.10822) was accepted at NeurIPS 2026. I have also co-authored [benchmarks and evaluations](/publications/) for LiDAR sensor contamination, network intrusion detection, virtual sensing, and large language models on engineering tasks.
 
-In standardization, I co-draft the guideline VDI/VDE 2670 Blatt 1 on AI model documentation and contribute to VDI guidance on AI safety and security.
+In standardization, I am one of the principal drafting contributors to the upcoming guideline VDI/VDE 2670 Blatt 1 on standardized information about AI models. Its planned scope includes data and model quality as well as robustness and test criteria. I also contribute my expertise in AI safety to the VDI/VDE technical committee on mechatronics.
 
 I am interested in how we can evaluate more capable AI systems, understand where they fail, and use that understanding to make them safer.
 

@@ -8,13 +8,20 @@ $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 
-$background                 : #474747;
-$background-light           : mix(#fff, $background, 80%);
-$background-lighter         : mix(#fff, $background, 90%);
-$text                       : #ffffff;
-$link                       : #0ea1c5;
-$link-dark                  : mix(#000, $link, 25%);
-$link-light                 : mix(#fff, $link, 25%);
+/* A near-black background with a slight blue tint and off-white text. The
+   earlier mid-gray background (#474747) with pure white text read flat and
+   gave links too little contrast. Text, muted text, and links all pass WCAG AA
+   against the background. */
+$background                 : #1b1e22;
+$background-raised          : #23272c;
+$border                     : #33383f;
+$border-strong              : #484e56;
+$text                       : #e3e6e9;
+$text-light                 : #9ea5ad;
+$text-muted                 : #b4bac1;
+$link                       : #6fc3db;
+$link-hover                 : #a3daea;
+$link-visited               : #8cbccc;
 
 /* Color codes used for the site */
 $danger-color               : #ee5f5b;
@@ -35,20 +42,30 @@ $sidebar-screen-min-width   : 1024px;
 
 /* Dark theme for the site */
 html[data-theme="dark"] {
-    --global-base-color                 : #{$background};
+    color-scheme                        : dark;
+    --global-base-color                 : #{$border-strong};
     --global-bg-color                   : #{$background};
-    --global-footer-bg-color            : #{$background};
-    --global-border-color               : #{$light-gray};
-    --global-dark-border-color          : #{$background-light};
-    --global-code-background-color      : #fafafa;
-    --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : #{$light-gray};
+    --global-footer-bg-color            : #{$background-raised};
+    --global-border-color               : #{$border};
+    --global-dark-border-color          : #{$border-strong};
+    --global-code-background-color      : #{$background-raised};
+    --global-code-text-color            : #{$text};
+    --global-fig-caption-color          : #{$text-light};
     --global-link-color                 : #{$link};
-    --global-link-color-hover           : #{$link-dark};
-    --global-link-color-visited         : #{$link-light};
+    --global-link-color-hover           : #{$link-hover};
+    --global-link-color-visited         : #{$link-visited};
     --global-masthead-link-color        : #{$text};
-    --global-masthead-link-color-hover  : #{$background-light};
+    --global-masthead-link-color-hover  : #{$text-light};
     --global-text-color                 : #{$text};
-    --global-text-color-light           : #{$light-gray};
-    --global-thead-color                : #{$background-lighter};
+    --global-text-color-light           : #{$text-light};
+    --global-text-color-muted           : #{$text-muted};
+    --global-thead-color                : #{$background-raised};
+
+    /* Brand icons drawn in near-black would vanish on the dark background */
+    .fa-github,
+    .fa-x-twitter,
+    .fa-researchgate,
+    .ai-google-scholar {
+        color: var(--global-text-color);
+    }
 }
