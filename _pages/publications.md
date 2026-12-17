@@ -6,6 +6,13 @@ author_profile: true
 
 My publications are also listed on [Google Scholar](https://scholar.google.com/citations?user=6zM4XWIAAAAJ).
 
+## Forthcoming
+
+- **Reliable Virtual Sensing: A Multi-Domain Benchmark for Robustness Under Sensor Failures**<br>
+  J. U. Brandt, N. C. Puetz, **A. Windmann**, M. Hilbert, E. Raponi, T. Bäck, T. Bartz-Beielstein.<br>
+  *Accepted at ICLR 2027.*
+  [arXiv](https://arxiv.org/abs/2609.18396)
+
 ## 2026
 
 - **Benchmarking Sensor-Fault Robustness in Forecasting**<br>
@@ -20,10 +27,6 @@ My publications are also listed on [Google Scholar](https://scholar.google.com/c
   G. Manca, **A. Windmann**, M. Dix, R. Hühnerbein, A. Fay.<br>
   *IEEE ETFA 2026.*
   [DOI](https://doi.org/10.1109/ETFA68377.2026.11725192)
-- **Reliable Virtual Sensing: A Multi-Domain Benchmark for Robustness Under Sensor Failures**<br>
-  J. U. Brandt, N. C. Puetz, **A. Windmann**, M. Hilbert, E. Raponi, T. Bäck, T. Bartz-Beielstein.<br>
-  *arXiv preprint 2609.18396.*
-  [arXiv](https://arxiv.org/abs/2609.18396)
 - **From Reconstruction to Imputation: Test-Time Optimization for Missing Time-Series Channels**<br>
   B. Ludwig, **A. Windmann**, R. Heesch, O. Niggemann.<br>
   *arXiv preprint 2611.06612.*

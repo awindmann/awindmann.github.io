@@ -10,7 +10,7 @@ redirect_from:
 
 I design evaluations that show how machine learning models fail when sensors break or operating conditions change. I do this work as a doctoral candidate at Helmut Schmidt University in Hamburg, where I lead a machine learning research group for cyber-physical systems.
 
-My main project is [SensorFault-Bench](https://github.com/awindmann/SensorFault-Bench), an open-source benchmark that tests how time series forecasting models degrade under controlled sensor faults. [The paper introducing it](https://arxiv.org/abs/2605.10822) was accepted at NeurIPS 2026. I have also co-authored [benchmarks and evaluations](/publications/) for LiDAR sensor contamination, network intrusion detection, virtual sensing, and large language models on engineering tasks.
+In [our NeurIPS 2026 paper](https://arxiv.org/abs/2605.10822), we introduce [SensorFault-Bench](https://github.com/awindmann/SensorFault-Bench), an open-source benchmark that measures how sensor faults affect the accuracy of time series forecasts. I also co-authored [Reliable Virtual Sensing](https://arxiv.org/abs/2609.18396), a benchmark paper accepted at ICLR 2027. My [other evaluation work](/publications/) covers LiDAR sensor contamination, network intrusion detection, and large language models on engineering tasks.
 
 In standardization, I am one of the principal drafting contributors to the upcoming guideline VDI/VDE 2670 Blatt 1 on standardized information about AI models. Its planned scope includes data and model quality as well as robustness and test criteria. I also contribute my expertise in AI safety to the VDI/VDE technical committee on mechatronics.
 
@@ -22,6 +22,10 @@ I am interested in how we can evaluate more capable AI systems, understand where
   **A. Windmann**, P. Wittenberg, G. Manca, M. Dix, J. U. Brandt, O. Niggemann.<br>
   *NeurIPS 2026, Evaluations & Datasets Track.*
   [arXiv](https://arxiv.org/abs/2605.10822) · [Code](https://github.com/awindmann/SensorFault-Bench)
+- **Reliable Virtual Sensing: A Multi-Domain Benchmark for Robustness Under Sensor Failures**<br>
+  J. U. Brandt, N. C. Puetz, **A. Windmann**, M. Hilbert, E. Raponi, T. Bäck, T. Bartz-Beielstein.<br>
+  *Accepted at ICLR.*
+  [arXiv](https://arxiv.org/abs/2609.18396)
 - **Industrial AI Robustness Card for Time Series Models**<br>
   **A. Windmann**, B. Stratmann, M. Lyashenko, O. Niggemann.<br>
   *23rd IFAC World Congress, 2026.*

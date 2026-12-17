@@ -17,7 +17,7 @@ Helmut Schmidt University, Hamburg · Professorship of Computer Science in Mecha
 - Developed [SensorFault-Bench](https://github.com/awindmann/SensorFault-Bench) (NeurIPS 2026), an open-source benchmark for forecasting robustness under controlled sensor faults. Its comparison of architectures and robustness-improvement methods shows that the ranking of models on clean data can differ from their ranking under the worst fault scenario.
 - Designed the [Industrial AI Robustness Card](https://github.com/awindmann/Industrial-AI-Robustness-Card) (IFAC World Congress 2026), a model card that documents the robustness and uncertainty of industrial time series models and maps each of its categories to the EU AI Act.
 - Lead a machine learning research group for cyber-physical systems, including its grant proposals and the co-supervision of doctoral researchers.
-- Co-authored evaluations of large language models on engineering tasks and on hallucinations in their explanations of sensor anomalies, as well as benchmarks for virtual sensing, LiDAR cover contamination, and network intrusion detection.
+- Co-authored evaluations of large language models on engineering tasks and on hallucinations in their explanations of sensor anomalies, as well as benchmarks for [virtual sensing under sensor failures](https://arxiv.org/abs/2609.18396) (ICLR), LiDAR cover contamination, and network intrusion detection.
 - Co-organize workshops and the ML4CPS conference.
 
 ### Research Associate <span class="cv-date">Oct 2020–May 2023</span>
@@ -87,6 +87,10 @@ Specialization in stochastics.
   **A. Windmann**, P. Wittenberg, G. Manca, M. Dix, J. U. Brandt, O. Niggemann.<br>
   *NeurIPS 2026, Evaluations & Datasets Track.*
   [arXiv](https://arxiv.org/abs/2605.10822) · [Code](https://github.com/awindmann/SensorFault-Bench)
+- **Reliable Virtual Sensing: A Multi-Domain Benchmark for Robustness Under Sensor Failures**<br>
+  J. U. Brandt, N. C. Puetz, **A. Windmann**, M. Hilbert, E. Raponi, T. Bäck, T. Bartz-Beielstein.<br>
+  *Accepted at ICLR 2027.*
+  [arXiv](https://arxiv.org/abs/2609.18396)
 - **Industrial AI Robustness Card for Time Series Models**<br>
   **A. Windmann**, B. Stratmann, M. Lyashenko, O. Niggemann.<br>
   *23rd IFAC World Congress, 2026.*
