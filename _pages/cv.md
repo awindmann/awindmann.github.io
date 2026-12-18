@@ -17,7 +17,7 @@ Helmut Schmidt University, Hamburg · Professorship of Computer Science in Mecha
 - Developed [SensorFault-Bench](https://github.com/awindmann/SensorFault-Bench) (NeurIPS 2026), an open-source benchmark for forecasting robustness under controlled sensor faults. Its comparison of architectures and robustness-improvement methods shows that the ranking of models on clean data can differ from their ranking under the worst fault scenario.
 - Designed the [Industrial AI Robustness Card](https://github.com/awindmann/Industrial-AI-Robustness-Card) (IFAC World Congress 2026), a model card that documents the robustness and uncertainty of industrial time series models and maps each of its categories to the EU AI Act.
 - Lead a machine learning research group for cyber-physical systems, including its grant proposals and the co-supervision of doctoral researchers.
-- Co-authored evaluations of large language models on engineering tasks and on hallucinations in their explanations of sensor anomalies, as well as benchmarks for [virtual sensing under sensor failures](https://arxiv.org/abs/2609.18396) (ICLR), LiDAR cover contamination, and network intrusion detection.
+- Co-authored evaluations of large language models on engineering tasks and on hallucinations in their explanations of sensor anomalies, as well as benchmarks for [virtual sensing under sensor failures](https://arxiv.org/abs/2609.18396) (ICLR 2027), LiDAR cover contamination, and network intrusion detection.
 - Co-organize workshops and the ML4CPS conference.
 
 ### Research Associate <span class="cv-date">Oct 2020–May 2023</span>

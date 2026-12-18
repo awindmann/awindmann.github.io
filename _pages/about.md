@@ -24,7 +24,7 @@ I am interested in how we can evaluate more capable AI systems, understand where
   [arXiv](https://arxiv.org/abs/2605.10822) · [Code](https://github.com/awindmann/SensorFault-Bench)
 - **Reliable Virtual Sensing: A Multi-Domain Benchmark for Robustness Under Sensor Failures**<br>
   J. U. Brandt, N. C. Puetz, **A. Windmann**, M. Hilbert, E. Raponi, T. Bäck, T. Bartz-Beielstein.<br>
-  *Accepted at ICLR.*
+  *Accepted at ICLR 2027.*
   [arXiv](https://arxiv.org/abs/2609.18396)
 - **Industrial AI Robustness Card for Time Series Models**<br>
   **A. Windmann**, B. Stratmann, M. Lyashenko, O. Niggemann.<br>
